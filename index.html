@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADS site redesign</title>
+<meta name="claude:search" content="A modern redesign of the Advanced Derivative Solutions (ADS) corporate website, in French. Home page with a deep blue hero and trading dashboard illustration, values, method, services, the Quantara and Quest products, client logos and contact. Corporate fintech website concept.">
+<meta name="description" content="Advanced Derivative Solutions conçoit des plateformes et services sur mesure pour les marchés de capitaux, l'asset management et le private equity : Quantara et Quest.">
+<meta property="og:title" content="ADS site redesign">
+<meta property="og:description" content="Advanced Derivative Solutions conçoit des plateformes et services sur mesure pour les marchés de capitaux, l'asset management et le private equity : Quantara et Quest.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#071a4a">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="ADS accueil"><img src="img/ADS-logo.png" alt="ADS, Advanced Derivative Solutions" width="168" height="51"></a>
+    <nav id="nav"><a href="index.html" aria-current=page>Accueil</a><a href="nous-connaitre.html">Nous connaître</a><a href="pourquoi-ads.html">Pourquoi ADS</a><a href="solutions.html">Solutions</a><a href="carriere.html">Carrière</a><a href="contacts.html">Contact</a></nav>
+    <a class="btn p" href="contacts.html">Parlons de votre projet</a>
+    <button id="mbtn" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main>
+
+
+<section class="hero band" id="accueil">
+  <div class="wrap">
+    <div>
+      <p class="kick">Le digital au service de la finance</p>
+      <h1>Au service de l'avenir des marchés de capitaux et du private equity</h1>
+      <p class="lead">Des plateformes et des services sur mesure pour les salles de marchés, les sociétés de gestion et les acteurs du private equity, qui s'intègrent à vos processus existants.</p>
+      <div class="cta">
+        <a class="btn p" href="solutions.html">Découvrir nos solutions</a>
+        <a class="btn g" href="contacts.html">Nous contacter</a>
+      </div>
+      <div class="since">
+        <div><b>Depuis 2007</b>au service de la finance</div>
+        <div><b>Finance, quant, tech</b>une triple expertise</div>
+        <div><b>Quantara et Quest</b>nos plateformes</div>
+      </div>
+    </div>
+    <div>
+      <div class="dash" role="img" aria-label="Illustration d'un tableau de bord Quantara : pricing, risque et positions">
+        <div class="bar"><i></i><i></i><i></i><span>Quantara</span>&nbsp;· Risque cross-asset</div>
+        <div class="body">
+          <div class="kpi">P&amp;L du jour<b data-count="1.24" data-dec="2" data-pre="+" data-suf=" M€">+1,24 M€</b><em>+3,1 %</em></div>
+          <div class="kpi">VaR 99 %<b data-count="4.8" data-dec="1" data-suf=" M€">4,8 M€</b><em class="d">+0,4 %</em></div>
+          <div class="kpi">Delta net<b data-count="-212" data-dec="0" data-suf=" k€">−212 k€</b><em>couvert</em></div>
+          <div class="chart"><svg id="hc" viewBox="0 0 520 150" preserveAspectRatio="none" style="width:100%;height:150px"></svg></div>
+          <div class="rows">
+            <div><span>EUR/USD Call 3M</span><span>Vega 18 k</span><span>+42 k€</span></div>
+            <div><span>Swap 10Y EUR</span><span>DV01 9,6 k</span><span>−11 k€</span></div>
+            <div><span>Autocall CAC 40</span><span>Gamma 2,1 k</span><span>+68 k€</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="note">Illustration avec des données fictives.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="nous">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <p class="kick">Nous connaître</p>
+        <h2>La finance, le quantitatif et la technologie, réunis dans une seule équipe</h2>
+      </div>
+      <div>
+        <p class="lead">Nous combinons expertise métier, modélisation quantitative et savoir-faire technique pour concevoir des solutions qui épousent vos processus existants, au lieu de vous imposer les nôtres.</p>
+        <p class="lead">Nous vous accompagnons pas à pas dans votre transformation digitale : moderniser vos outils, piloter vos activités et garder une longueur d'avance sur les évolutions des marchés et de la réglementation.</p>
+        <a class="more" href="nous-connaitre.html">Découvrir notre équipe <span>→</span></a>
+      </div>
+    </div>
+    <div class="vals">
+      <div class="val"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Engagement</h3><p>Une livraison rapide et efficace qui construit la confiance de nos clients, projet après projet.</p></div>
+      <div class="val"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Innovation</h3><p>Des solutions évolutives, toujours à jour des dernières technologies et pratiques de marché.</p></div>
+      <div class="val"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><h3>Performance</h3><p>Des plateformes de haute qualité, intuitives et faciles à intégrer à votre système d'information.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band why" id="pourquoi">
+  <div class="wrap two">
+    <div>
+      <p class="kick">Pourquoi ADS</p>
+      <h2>Des projets construits autour de vos besoins, pas d'un catalogue</h2>
+      <p class="lead">Chaque mission part de votre réalité métier. Nous livrons par itérations courtes et ajustons en continu jusqu'à la mise en production.</p>
+      <a class="more" href="pourquoi-ads.html">Pourquoi choisir ADS <span>→</span></a>
+    </div>
+    <div class="diff">
+      <div><h3>Triple expertise</h3><p>IT, quantitative et métier : une même équipe parle le langage des traders, des risk managers et des développeurs.</p></div>
+      <div><h3>Livraison agile</h3><p>Des ajustements continus tout au long du projet, pour coller au plus près de vos priorités.</p></div>
+      <div><h3>Robustesse éprouvée</h3><p>Des solutions testées en conditions réelles, dans des environnements de production exigeants.</p></div>
+      <div><h3>Sur mesure</h3><p>Des projets conçus autour de vos besoins, et non à partir d'une offre standard.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band proc">
+  <div class="wrap">
+    <p class="kick" style="color:var(--acc)">Notre méthode</p>
+    <h2>Quatre étapes, de l'analyse au déploiement</h2>
+    <p class="lead">Un processus clair, et la formation de vos équipes à la clé.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="solutions">
+  <div class="wrap">
+    <p class="kick">Solutions</p>
+    <h2>Nos services</h2>
+    <p class="lead">Un accompagnement complet, avant, pendant et après vos projets.</p>
+    <div class="svcs" id="svcs"></div>
+  </div>
+</section>
+
+<section class="band prods">
+  <div class="wrap">
+    <p class="kick">Nos produits</p>
+    <h2>Deux plateformes pour piloter vos activités</h2>
+
+    <div class="prod">
+      <div class="txt">
+        <span class="tag">Marchés de capitaux</span>
+        <img class="plogo" src="img/qcm-logo.png" alt="Quantara"><h3 class="sr">Quantara</h3>
+        <p class="lead">Pricing, risque et suivi des positions cross-asset pour les banques d'investissement, les sociétés de gestion et les hedge funds.</p>
+        <ul><li>Pricing multi-actifs</li><li>Mesure et suivi du risque</li><li>Suivi des positions en temps réel</li></ul>
+        <a class="btn p" href="solutions.html#quantara">Découvrir Quantara</a>
+      </div>
+      <div class="shot"><svg id="q1" viewBox="0 0 560 320" style="width:100%;height:auto" role="img" aria-label="Aperçu de l'interface Quantara"></svg></div>
+    </div>
+
+    <div class="prod r">
+      <div class="txt">
+        <span class="tag">Private equity</span>
+        <img class="plogo" src="img/qpe-logo.png" alt="Quest"><h3 class="sr">Quest</h3>
+        <p class="lead">Une plateforme unique pour la gestion des fonds de private equity, des holdings et des investisseurs.</p>
+        <ul><li>Gestion des fonds et des holdings</li><li>Suivi des investisseurs</li><li>Une seule source de vérité</li></ul>
+        <a class="btn p" href="solutions.html#quest">Découvrir Quest</a>
+      </div>
+      <div class="shot"><svg id="q2" viewBox="0 0 560 320" style="width:100%;height:auto" role="img" aria-label="Aperçu de l'interface Quest"></svg></div>
+    </div>
+    <p class="note" style="color:var(--mute)">Aperçus d'interface illustratifs, avec des données fictives.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kick">Références</p>
+    <h2>Ils nous font confiance</h2>
+    <div class="logos" id="logos"></div>
+  </div>
+</section>
+
+<section class="band career" id="carriere">
+  <div class="wrap">
+    <div>
+      <h2>Rejoignez l'équipe ADS</h2>
+      <p>Ingénieurs, quants, consultants : construisez avec nous les outils des marchés de demain.</p>
+    </div>
+    <a class="btn" href="carriere.html">Voir les offres</a>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap two">
+    <div>
+      <p class="kick">Contact</p>
+      <h2>Parlons de votre projet</h2>
+      <p class="lead">Une question, un besoin, un projet ? Notre équipe vous répond rapidement.</p>
+      <a class="btn p" style="background:var(--blue);color:#fff" href="contacts.html">Nous écrire</a>
+    </div>
+    <div class="cinfo" style="margin:0">
+      <div><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>E-mail</small><b>contact@aderivatives.com</b></span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span><small>Téléphone</small><b>+216 71 234 333</b></span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Adresse</small><b>Immeuble Ennour, 7e étage<br>Centre Urbain Nord, 1080 Tunis, Tunisie</b></span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="index.html"><img src="img/footer-logo.png" alt="ADS, Advanced Derivative Solutions"></a>
+      <p>Advanced Derivative Solutions. Le digital au service de la finance, depuis 2007.</p>
+      <p>contact@aderivatives.com<br>+216 71 234 333</p>
+      <div class="social"><a href="https://www.linkedin.com/company/advanced-derivative-solutions/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a><a href="https://www.facebook.com/Advancedderivativesolutions/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.6l.4-3z"/></svg></a></div>
+    </div>
+    <div><h4>Entreprise</h4><a href="index.html">Accueil</a><a href="nous-connaitre.html">Nous connaître</a><a href="pourquoi-ads.html">Pourquoi ADS</a></div>
+    <div><h4>Solutions</h4><a href="solutions.html#quantara">Quantara</a><a href="solutions.html#quest">Quest</a><a href="solutions.html">Services</a></div>
+    <div><h4>Nous rejoindre</h4><a href="carriere.html">Carrière</a><a href="carriere.html#offres">Recrutement</a><a href="contacts.html">Contact</a><a href="index.html">Plan du site</a></div>
+  </div>
+  <div class="copy"><span>© 2026 Advanced Derivative Solutions</span><span>Immeuble Ennour, Centre Urbain Nord, 1080 Tunis</span></div>
+</footer>
+<script src="site.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const ico={
+ a:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/>',
+ b:'<path d="M4 20h16M6 16V9M11 16V5M16 16v-6"/>',
+ c:'<path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/>',
+ d:'<path d="M5 12l5 5L20 7"/>'
+};
+const steps=[
+ ['a','Analyse','Compréhension de vos besoins, de vos processus et de vos contraintes.'],
+ ['b','Construction','Conception et développement de la solution, par itérations.'],
+ ['c','Validation','Tests et recette en conditions réelles avec vos équipes.'],
+ ['d','Déploiement','Mise en production et formation de vos équipes.']
+];
+$('#steps').innerHTML=steps.map(s=>`<div class="step"><div class="dot"><svg viewBox="0 0 24 24">${ico[s[0]]}</svg></div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+
+const svcs=[
+ ['Conseil métier et quant','Cadrage, modélisation et expertise des produits dérivés et du private equity.'],
+ ['Développement sur mesure','Des outils construits pour vos processus, vos données et vos utilisateurs.'],
+ ['Intégration agile','Scrum, sprints courts et intégration continue dans votre système d\'information.'],
+ ['Accompagnement','Un support continu, avant, pendant et après chaque projet.']
+];
+$('#svcs').innerHTML=svcs.map(s=>`<div class="svc"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+$('#logos').innerHTML=[['mckay-brothers','McKay Brothers'],['biat','BIAT'],['africinvest','AfricInvest'],['bnp-paribas','BNP Paribas'],['la-francaise','La Française'],['bnp-fortis','BNP Paribas Fortis'],['key-capital-partners','Key Capital Partners'],['lyxore','Lyxor'],['bbva','BBVA']].map(n=>`<div><img src="img/references/${n[0]}.jpg" alt="${n[1]}" loading="lazy"></div>`).join('');
+
+// hero chart
+{
+ let y=90,pts=[];for(let i=0;i<=52;i++){y+=Math.sin(i*.7)*6+Math.cos(i*.31)*5-1.1;pts.push([i*10,Math.max(16,Math.min(136,y))]);}
+ const d=pts.map((p,i)=>(i?'L':'M')+p[0]+' '+p[1].toFixed(1)).join(' ');
+ $('#hc').innerHTML=`<defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0099dd" stop-opacity=".55"/><stop offset="1" stop-color="#0099dd" stop-opacity="0"/></linearGradient></defs>
+ ${[30,70,110].map(v=>`<line x1="0" x2="520" y1="${v}" y2="${v}" stroke="#1c2f66"/>`).join('')}
+ <path class="fillin" d="${d} L520 150 L0 150Z" fill="url(#hg)"/><path class="draw" pathLength="1" d="${d}" fill="none" stroke="#8fb4ff" stroke-width="2.4" vector-effect="non-scaling-stroke"/>
+ <circle class="ping" cx="520" cy="${pts[52][1]}" r="4" fill="#9bca3b"/><circle class="fillin" cx="520" cy="${pts[52][1]}" r="4" fill="#9bca3b"/>`;
+}
+
+// product mockups
+const frame=(t,inner)=>`<rect width="560" height="320" rx="12" fill="#0b1838"/><rect width="560" height="36" rx="12" fill="#0f2049"/><rect y="24" width="560" height="12" fill="#0f2049"/>
+<circle cx="20" cy="18" r="5" fill="#2a3f7a"/><circle cx="36" cy="18" r="5" fill="#2a3f7a"/><circle cx="52" cy="18" r="5" fill="#2a3f7a"/>
+<text x="76" y="23" fill="#fff" font-family="Inter,sans-serif" font-size="13" font-weight="600">${t}</text>
+<rect x="0" y="36" width="110" height="284" fill="#0a1532"/>
+${['Tableau de bord','Positions','Risque','Rapports'].map((m,i)=>`<rect x="10" y="${52+i*34}" width="90" height="26" rx="6" fill="${i?'transparent':'#1d3a8a'}"/><text x="20" y="${69+i*34}" fill="${i?'#7f93c9':'#fff'}" font-family="Inter,sans-serif" font-size="11">${m}</text>`).join('')}${inner}`;
+const T=(x,y,s,c='#9fb3e6',z=11,w=400)=>`<text x="${x}" y="${y}" fill="${c}" font-family="Inter,sans-serif" font-size="${z}" font-weight="${w}">${s}</text>`;
+
+let bars='';[62,88,54,110,96,130,118].forEach((h,i)=>{bars+=`<rect x="${136+i*30}" y="${296-h}" width="18" height="${h}" rx="3" fill="${i==5?'#9bca3b':'#0099dd'}"/>`});
+const heat=[];for(let r=0;r<4;r++)for(let c=0;c<5;c++){const v=Math.sin(r*1.7+c*1.1);heat.push(`<rect x="${370+c*34}" y="${150+r*30}" width="30" height="26" rx="4" fill="${v>0?'#9bca3b':'#ff6b5a'}" fill-opacity="${(.25+Math.abs(v)*.7).toFixed(2)}"/>`)}
+$('#q1').innerHTML=frame('Quantara',
+ [['P&L',' +1,24 M€'],['VaR 99 %',' 4,8 M€'],['Positions',' 1 382']].map((k,i)=>`<rect x="${126+i*144}" y="50" width="132" height="58" rx="8" fill="#0f2049"/>${T(138+i*144,72,k[0])}${T(138+i*144,96,k[1],'#fff',16,600)}`).join('')+
+ `<rect x="126" y="120" width="228" height="188" rx="8" fill="#0f2049"/>${T(138,140,'Exposition par classe d\'actifs')}${bars}`+
+ `<rect x="362" y="120" width="186" height="188" rx="8" fill="#0f2049"/>${T(372,140,'Sensibilités')}${heat.join('')}`);
+
+const funds=[['Fonds I',86],['Fonds II',64],['Fonds III',41],['Holding',72]];
+$('#q2').innerHTML=frame('Quest',
+ [['Engagements','250 M€'],['Appelé','168 M€'],['TRI net','14,2 %']].map((k,i)=>`<rect x="${126+i*144}" y="50" width="132" height="58" rx="8" fill="#0f2049"/>${T(138+i*144,72,k[0])}${T(138+i*144,96,k[1],'#fff',16,600)}`).join('')+
+ `<rect x="126" y="120" width="250" height="188" rx="8" fill="#0f2049"/>${T(138,140,'Appels de fonds par véhicule')}`+
+ funds.map((f,i)=>`${T(138,172+i*34,f[0],'#c3d2f7')}<rect x="200" y="${162+i*34}" width="160" height="12" rx="6" fill="#1c2f66"/><rect x="200" y="${162+i*34}" width="${f[1]*1.6}" height="12" rx="6" fill="${i==0?'#9bca3b':'#0099dd'}"/>`).join('')+
+ `<rect x="384" y="120" width="164" height="188" rx="8" fill="#0f2049"/>${T(396,140,'Investisseurs')}
+ <circle cx="466" cy="222" r="52" fill="none" stroke="#1c2f66" stroke-width="18"/>
+ <circle cx="466" cy="222" r="52" fill="none" stroke="#0099dd" stroke-width="18" stroke-dasharray="190 327" transform="rotate(-90 466 222)"/>
+ <circle cx="466" cy="222" r="52" fill="none" stroke="#9bca3b" stroke-width="18" stroke-dasharray="80 327" stroke-dashoffset="-190" transform="rotate(-90 466 222)"/>
+ ${T(450,227,'48 LP','#fff',13,600)}`);
+
+}</script>
+</body>
+</html>
