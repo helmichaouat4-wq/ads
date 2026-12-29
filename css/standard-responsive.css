@@ -1,0 +1,149 @@
+@media (max-width: 1196px){
+    .container {
+        max-width: 100%;
+    }
+}
+@media (max-width: 2000px){
+    .container {
+        max-width: 1400px;
+    }
+}
+@media (min-width: 1200px){
+    .container {
+        max-width: 83rem;
+    }
+}
+@media screen and (max-width: 1440px) {
+    .container {
+        max-width: 1140px;
+    }
+    .navbar-fixed {
+        max-width: 1400px;
+        width:100%;
+        margin-right: auto;
+        margin-left:auto;
+    }
+    section.logo-bar {
+        padding: 10px 0;
+    }
+    .navbar.navbar-expand-lg{
+        padding:0;
+    }
+    .logo img{
+        width:33%;
+    }
+    section.top-bar .contacts,
+    section.top-bar .social-media{
+        padding: 5px 0;
+    }
+    footer{
+        margin-top: 15px;
+    }
+    .footer-top-bar{
+        padding: 5px;
+        min-height: 42px;
+        max-height: 42px;
+    }
+    .footer-nav a.nav-link{
+        font-size: 12px;
+    }
+    .footer-bottom-bar{
+        padding: 8px;
+        font-size: 12px;
+    }
+    .footer-bottom-bar h3{
+        font-size: 12px;
+    }
+    p.description{
+        font-size: 16px;
+    }
+    h2.title{
+        font-size: 20px;
+    }
+    button.blue-btn{
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 1200px) {
+    section.logo-bar .logo span {
+        display: none;
+    }
+}
+@media screen and (max-width: 1101px) {
+    .footer-top-bar span {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    h2.title {
+        font-size: 20px;
+    }
+    span.slogan{
+        display: none;
+    }
+    p.description {
+        font-size: 16px;
+    }
+    .blue-btn {
+        font-size: 18px;
+    }
+    .footer-top-bar {
+        max-height: 90px;
+    }
+    footer a.nav-link {
+        font-size: 12px;
+    }
+    .logo img {
+        width: auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .footer-top-bar span {
+        display: none;
+    }
+    ul.nav.justify-content-end {
+        display: block;
+        text-align: left;
+    }
+}
+@media screen and (max-width: 576px) {
+    footer a.nav-link {
+        display: none;
+    }
+}
+@media screen and (max-width: 414px) {
+    section.top-picture {
+        height: 232px;
+    }
+    section.logo-bar .logo span {
+        display: none;
+    }
+    h2.title {
+        font-size: 18px;
+    }
+    p.description {
+        font-size: 14px;
+    }
+    .footer-nav {
+        display: none;
+    }
+    .blue-btn {
+        font-size: 15px;
+    }
+    footer {
+        margin-top: 0;
+    }
+}
+@media screen and (max-width: 375px) {
+    section.top-picture {
+        height: 180px;
+        background-size: cover;
+        background-position-y: top;
+        background-repeat: no-repeat;
+    }
+    .footer-bottom-bar h3 {
+        font-size: 10px;
+    }
+}

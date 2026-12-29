@@ -1,0 +1,668 @@
+/**----SECTION 1 HOME----*/
+.top-picture{
+    background-image: url("../img/CTA.png");
+    height:70vh;
+    background-repeat: no-repeat;
+    background-size: 100rem;
+    background-position-y: center;
+    background-position-x: center;
+}
+.container-fluid.top-picture-container{
+    /* background: linear-gradient(45deg, #004d61, #000000); */
+    /* background-image: url("../img/CTA.png"); */
+}
+.top-pic-content {
+    position: absolute;
+    top: 19%;
+    text-align: center;
+    right: 2%;
+}
+/*#video-background {*/
+    /*!*  making the video fullscreen  *!*/
+    /*position: absolute;*/
+    /*right: 0;*/
+    /*min-width: 100%;*/
+    /*width: 100vw;*/
+    /*height: 520px;*/
+    /*z-index: -100;*/
+    /*background-color: #000;*/
+/*}*/
+section.top-picture .top-pic-content h4 {
+    /** font-family: 'FreeStyleScript Regular'; **/
+    color: #ffffff;
+    margin-top: 0;
+    font-size: 20px;
+    font-family: 'OpenSans Regular';
+}
+/**----SECTION 2 PRESENTATION----*/
+.presentation p.description {
+    margin-bottom: 5px;
+}
+p.description {
+    font-size: 20px;
+}
+section.presentation {
+    padding: 55px 174px;
+    text-align: justify;
+    background: #004d6126;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+}
+section.valeur-identité {
+    padding: 55px 180px;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+section.valeur-identité .col {
+    text-align: center;
+}
+.row.content-valeur {
+    margin-top: 50px;
+}
+.content-valeur p{
+    font-size: 16px;
+}
+.content-valeur h4{
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-family: 'OpenSans Semibold';
+}
+/**----SECTION 3 OBJECTIF----*/
+section.objectif{
+    background-image: url("../img/bg-objectif.jpg");
+    height:465px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+section.objectif {
+    padding-top: 14rem;
+    color: #ffffff;
+}
+section.objectif h2 {
+    color: #ffd103;
+    font-family: 'OpenSans Bold';
+    font-size: 40px;
+}
+/**----SECTION 4 POURQUOI ADS----*/
+section.pourquoi-ads .bg-pourquoi-ads{
+    background-image: url("../img/pourquoi-ads.jpg");
+    height:480px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 15px 0;
+}
+section.pourquoi-ads .bg-pourquoi-ads h3 {
+    color: #ffffff;
+    font-size: 32px;
+    font-family: 'OpenSans Bold';
+    padding: 8% 7% 38% 7%;
+}
+section.pourquoi-ads .content-pourquoi-ads {
+    padding: 65px 15px;
+}
+section.pourquoi-ads .content-pourquoi-ads h2.title {
+    margin-bottom: 25px;
+}
+section.pourquoi-ads .content-pourquoi-ads h5 {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.content-pourquoi-ads ul {
+    list-style: none;
+    padding: 0 20px;
+    font-size: 20px;
+    margin-bottom: 0;
+}
+section.pourquoi-ads .content-pourquoi-ads ul li {
+    line-height: 2.5;
+    font-size: 20px;
+}
+
+/**----SECTION 5 CHART SOLUTIONS----*/
+section.chart-solutions{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+section.chart-solutions h3{
+    margin-bottom: 50px;
+}
+.chart-solutions .chart-content{
+    margin: 0 auto;
+    padding-left: 5rem;
+    position: relative;
+    bottom: 50px;
+}
+.chart-solutions .chart-description{
+    text-align: center;
+    max-width: 16rem;
+}
+.chart-solutions .chart-description.construction-block{
+    max-width: 16rem;
+}
+.chart-solutions .chart-description.deployment-block{
+    max-width: 17rem;
+}
+.chart-solutions .chart-description h4{
+    color: #08677f;
+    font-family: 'OpenSans Bold';
+    font-size: 20px;
+    margin: 20px 0;
+    text-transform: uppercase;
+}
+.chart-solutions .chart-description p{
+    font-family: 'OpenSans Regular';
+    font-size: 20px;
+}
+.chart-solutions .chart-description img{
+    margin: 10px 0;
+}
+
+/**----SECTION 6 SECTION SOLUTION----*/
+section.solutions {
+    padding: 55px 0;
+}
+section.solutions .col{
+    margin: 0 4rem;
+    max-width: 33rem;
+    height: 558px;
+    text-align: left;
+    background: #fff;
+}
+section.solutions .logo-QFS{
+    position: absolute;
+    top: -24px;
+}
+section.solutions .progress{
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-radius: 0;
+    height: 10px;
+}
+.progress-bar {
+    transition-duration: 10s;
+}
+.qfs-progress .gradient{
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#162837+0,2c506f+18,4279a6+37,57a1dd+58,9ac7eb+83,bcd9f1+100 */
+    background: #162837; /* Old browsers */
+    background: -moz-linear-gradient(left, #162837 0%, #2c506f 18%, #4279a6 37%, #57a1dd 58%, #9ac7eb 83%, #bcd9f1 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(left, #162837 0%,#2c506f 18%,#4279a6 37%,#57a1dd 58%,#9ac7eb 83%,#bcd9f1 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to right, #162837 0%,#2c506f 18%,#4279a6 37%,#57a1dd 58%,#9ac7eb 83%,#bcd9f1 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#162837', endColorstr='#bcd9f1',GradientType=1 ); /* IE6-9 */
+}
+.qci-progress .gradient {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#162837+0,3b1c08+21,763710+45,b05317+67,eb6e1f+84,f5b994+100 */
+    background: #162837; /* Old browsers */
+    background: -moz-linear-gradient(left, #162837 0%, #3b1c08 21%, #763710 45%, #b05317 67%, #eb6e1f 84%, #f5b994 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(left, #162837 0%, #3b1c08 21%, #763710 45%, #b05317 67%, #eb6e1f 84%, #f5b994 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to right, #162837 0%, #3b1c08 21%, #763710 45%, #b05317 67%, #eb6e1f 84%, #f5b994 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#162837', endColorstr='#f5b994', GradientType=1); /* IE6-9 */
+}
+/*.qfs-progress .gradient1{*/
+    /*background-color: #162837;*/
+/*}*/
+/*.qfs-progress .gradient2{*/
+    /*background-color: #2c506f;*/
+/*}*/
+/*.qfs-progress .gradient3{*/
+    /*background-color: #4279a6;*/
+/*}*/
+/*.qfs-progress .gradient4{*/
+    /*background-color: #57a1dd;*/
+/*}*/
+/*.qfs-progress .gradient5{*/
+    /*background-color: #9ac7eb;*/
+/*}*/
+/*.qfs-progress .gradient6{*/
+    /*background-color: #bcd9f1;*/
+/*}*/
+section.solutions .col {
+    padding: 35px 28px;
+}
+section.solutions p.totale-solution-description{
+    margin: 0 100px 80px;
+}
+a.view-more-btn {
+    color: #212121;
+    font-size: 20px;
+    text-align: right;
+    font-family: 'OpenSans Bold';
+    text-transform: uppercase;
+}
+/**----SECTION 7 SECTION REFERENCES----*/
+section.references {
+    padding: 55px;
+}
+section.references h2.title {
+    margin-bottom: 50px;
+}
+.slick-prev::before {
+    content: "";
+    width:50px;
+    height:50px;
+    position: relative;
+    bottom: 17px;
+    left: -25px;
+    background-image: url("../img/prev.png");
+    display: block;
+}
+.slick-next::before {
+    content: "";
+    width:50px;
+    height:50px;
+    position: relative;
+    bottom: 17px;
+    left: -25px;
+    background-image: url("../img/next.png");
+    display: block;
+}
+.slick-slide{
+    margin:0 46px;
+    min-height: 70px;
+}
+.slick-slide img {
+    width: 100%;
+    transform: scale(0.9);
+    opacity: 0.5;
+}
+.slick-slide img:focus {
+     outline: none;
+}
+.slick-slide:focus {
+    outline: none;
+}
+
+
+.slick-center img {
+    transform: scale(1.3);
+    opacity: 1;
+}
+
+/**----SECTION 8 SECTION CONTACT US----*/
+#map {
+    margin-top:30px;
+    width: 100%;
+    height: 460px;
+    margin-bottom:20px;
+}
+.contact-information {
+    padding-top: 70px;
+    padding-bottom: 20px;
+}
+.contact-information h2 {
+    margin-bottom: 30px;
+}
+.contact-information .info-groupe {
+    border-left: 3px solid #b8eaff;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+.contact-information .info-groupe h5 {
+    margin-bottom: 0;
+    font-family: 'OpenSans Semibold';
+    font-weight: normal;
+    font-size: 20px;
+}
+.contact-information .info-groupe p {
+    margin-bottom: 0;
+    font-size: 20px;
+}
+.contact-information button.contact-btn {
+    padding: 15px 23px;
+    margin-top: 30px;
+}
+
+/**----RESPONSIVES MEDIA QUERI----*/
+@media screen and (max-width: 1440px) {
+    section.top-picture {
+        height: 430px;
+        background-position-y: -79px;
+    }
+    section.presentation,
+    section.valeur-identité{
+        padding: 40px;
+    }
+    .content-valeur p{
+        font-size: 14px;
+    }
+    section.objectif{
+        height:340px;
+        padding-top: 9%;
+    }
+    section.pourquoi-ads .content-pourquoi-ads h5,
+    section.pourquoi-ads .content-pourquoi-ads ul li{
+        font-size: 16px;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads{
+        height:404px;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads h3{
+        font-size: 26px;
+    }
+    section.chart-solutions{
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .chart-solutions .chart-content{
+        padding-left: 84px;
+    }
+    .chart-solutions .chart-description{
+        max-width: 185px;
+    }
+    .chart-solutions .chart-description.construction-block{
+        max-width: 255px;
+    }
+
+    section.chart-solutions h3{
+        margin-bottom: 40px;
+        font-size: 20px;
+    }
+    .chart-solutions .chart-description h4{
+        font-size: 16px;
+    }
+    .chart-solutions .chart-description p{
+        font-size: 14px;
+    }
+    section.solutions .col{
+        margin: 0 30px;
+        max-width: 500px;
+        height:500px;
+    }
+    .QFS-box h3,
+    .qci-box h3{
+        font-size: 18px;
+    }
+    a.view-more-btn{
+        font-size: 14px;
+    }
+    .slick-slide{
+        min-height:auto;
+    }
+    .contact-information .info-groupe h5,
+    .contact-information .info-groupe p{
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 1280px) {
+    section.presentation {
+        padding: 30px 30px;
+    }
+    section.solutions .col {
+        margin: 0 auto;
+    }
+    section.solutions p.totale-solution-description {
+        margin: 0 20px 80px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    section.presentation {
+        padding: 55px 18px;
+    }
+
+    section.valeur-identité {
+        padding: 55px 20px;
+    }
+    section.valeur-identité img {
+        width: 50%;
+    }
+    section.valeur-identité h4 {
+        font-size: 18px;
+        margin-top: 20px;
+        text-transform: uppercase;
+        font-family: 'OpenSans Semibold';
+    }
+    section.objectif {
+        height: 320px;
+    }
+    section.objectif h5 {
+        font-size: 18px;
+    }
+
+    section.pourquoi-ads .bg-pourquoi-ads {
+        height: 406px;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads h3 {
+        font-size: 23px;
+    }
+    section.pourquoi-ads .content-pourquoi-ads {
+        padding: 50px 15px;
+    }
+    section.pourquoi-ads .content-pourquoi-ads h5 {
+        font-size: 18px;
+    }
+    section.pourquoi-ads .content-pourquoi-ads ul li {
+        font-size: 18px;
+    }
+
+    .chart-solutions .chart-description h4 {
+        font-size: 18px;
+    }
+    .chart-solutions .chart-description p {
+        font-size: 14px;
+    }
+    .chart-solutions .chart-content {
+        padding-left: 47px;
+    }
+    .chart-solutions .chart-description {
+        text-align: center;
+        max-width: 180px;
+    }
+    .chart-solutions .chart-description.construction-block {
+        max-width: 188px;
+    }
+
+    section.solutions .col {
+        max-width: 457px;
+    }
+
+    .slick-slide{
+        margin:0 20px;
+    }
+    .contact-information .info-groupe p {
+        font-size: 16px;
+    }
+    .contact-information .info-groupe h5 {
+        font-size: 18px;
+    }
+
+    .contact-information button.contact-btn {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 768px) {
+    section.top-picture .top-pic-content h4 {
+        font-size: 47px;
+    }
+
+    section.objectif {
+        padding-top: 50px;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads {
+        height: 350px;
+        background-position-x: -103px;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads h3 {
+        font-size: 18px;
+    }
+    section.pourquoi-ads .content-pourquoi-ads ul li {
+        font-size: 15px;
+    }
+    section.pourquoi-ads .content-pourquoi-ads h5 {
+        font-size: 16px;
+    }
+    section.pourquoi-ads .content-pourquoi-ads {
+        padding: 32px 15px;
+    }
+    .content-pourquoi-ads ul {
+        padding: 0;
+    }
+
+    .chart-solutions .chart-content {
+        padding-left: 75px;
+        bottom: 12px;
+    }
+    .chart-solutions .chart-description {
+        text-align: left;
+        max-width: 100%;
+        width: 283px;
+    }
+    .chart-solutions .chart-description img {
+        display: none;
+    }
+    .chart-solutions .chart-description.construction-block {
+        max-width: 100%;
+    }
+    .chart-solutions .chart-description.deployment-block {
+        margin-left: 0;
+    }
+
+    section.solutions .col {
+        max-width: 468px;
+    }
+    .QFS-box {
+        margin-bottom: 60px !important;
+    }
+    .slick-slide {
+        margin: 0 10px;
+    }
+
+    .contact-information button.contact-btn {
+        padding: 15px 7px;
+    }
+}
+@media screen and (max-width: 576px) {
+    .bg-pourquoi-ads button.blue-btn {
+        font-size: 13px;
+    }
+}
+@media screen and (max-width: 414px) {
+    #video-background {
+        height: auto;
+    }
+    .top-pic-content {
+        top: 43%;
+    }
+    section.top-picture .top-pic-content h4 {
+        font-size: 40px;
+    }
+    section.top-picture .top-pic-content img {
+        display: none;
+    }
+
+    section.presentation {
+        padding: 30px 15px;
+    }
+    section.valeur-identité {
+        padding: 30px 15px;
+    }
+    section.valeur-identité h4 {
+        font-size: 13px;
+    }
+    section.valeur-identité img {
+        width: 80px;
+    }
+
+    section.objectif {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    section.objectif {
+        height: 370px;
+        padding-top: 70px;
+    }
+    section.objectif h5 {
+        font-size: 14px;
+    }
+    section.pourquoi-ads .content-pourquoi-ads {
+        padding: 32px 15px 0;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads {
+        height: 160px;
+        background-position-x: 0;
+        background-position-y: -58px;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads h3 {
+        font-size: 20px;
+        padding: 15px 18px;
+    }
+
+    section.chart-solutions {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    section.chart-solutions h3 {
+        margin-bottom: 30px;
+        font-size: 18px;
+    }
+    .chart-solutions .chart-content {
+        padding-left: 0;
+        bottom: 0;
+    }
+    .chart-solutions .chart-description {
+        width: 100%;
+    }
+    .chart-solutions .chart-description h4 {
+        font-size: 16px;
+        margin: 0;
+    }
+    .chart-solutions .chart-description p {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+    section.solutions {
+        padding: 30px 0;
+    }
+    section.solutions p.totale-solution-description {
+        margin: 0 0 55px;
+    }
+    section.solutions .col {
+        max-width: 100%;
+        height:auto;
+    }
+    section.solutions h3 {
+        font-size: 20px;
+    }
+    #map {
+        margin-top: 30px;
+        height: 442px;
+        margin-bottom: 0;
+    }
+    .contact-information {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .contact-information .info-groupe p {
+        font-size: 14px;
+    }
+    .contact-information .info-groupe h5 {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 375px) {
+    section.top-picture .top-pic-content h4 {
+        font-size: 37px;
+    }
+    #video-background {
+        height: 180px;
+    }
+
+    section.valeur-identité img {
+        width: 60px;
+    }
+    section.valeur-identité h4 {
+        font-size: 11px;
+    }
+    section.objectif {
+        height: 425px;
+    }
+    section.pourquoi-ads .bg-pourquoi-ads h3 {
+        font-size: 15px;
+    }
+    .contact-information button.contact-btn {
+        font-size: 14px;
+    }
+
+}

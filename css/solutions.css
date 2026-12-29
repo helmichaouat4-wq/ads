@@ -1,0 +1,228 @@
+section.top-picture{
+    background-image: url("../img/bg-solutions.jpg");
+    height:466px;
+}
+.solution-citation {
+    padding-top: 8%;
+}
+.solution-citation h4 {
+    font-size: 32px;
+    color: #c89b27;
+    text-transform: uppercase;
+    line-height: 1.3;
+}
+.title-section{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.solutions-nav ul{
+    list-style: none;
+    padding: 0;
+}
+.solutions-nav li {
+  line-height: 2;
+}
+.solutions-nav {
+    padding: 40px 20px !important;
+    height: 100%;
+}
+.solution-nav-content{
+    padding: 10px 5px 10px 10px;
+}
+.solutions-nav button.nav-btn {
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
+    width: 100%;
+    height: 100%;
+}
+.QFS-content, .QCI-content {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.QFS-content h3,.QCI-content h3 {
+    font-family: 'OpenSans Bold';
+    font-size: 26px;
+    text-transform: uppercase;
+}
+.demo-section .bg-demo{
+    /*background-image: url("../img/devis-solution.png");*/
+    /*height: 602px;*/
+    /*width: 890px;*/
+    margin: 0 auto;
+    padding: 40px;
+}
+.bg-demo h5 {
+    font-size: 25px;
+    color: #0099dd;
+    text-transform: uppercase;
+}
+.yellow-btn {
+    padding: 17px 78px;
+    font-size: 20px;
+}
+.yellow-btn.hvr-ripple-out:before {
+    content: '';
+    position: absolute;
+    border: #d19b23 solid 6px;
+}
+.modal {
+    background: #007bff21;
+}
+.modal-content {
+    background-color: #007bff;
+    border: 0;
+    box-shadow: 0px 0px 3px 1px #5a5a5a;
+}
+.modal-body{
+    padding: 20px 40px 40px;
+    background: #ffffff;
+}
+.modal-header .close {
+    color: #fff;
+    text-shadow: none;
+    opacity: .5;
+}
+.brochure-modal .modal-header {
+    border-bottom: 2px solid #007bff;
+    background: #007bff;
+    color: #ffffff;
+}
+.brochure-modal-form .modal-content {
+    border-radius: 2px;
+}
+.brochure-modal-form .form-group.col-sm-12 {
+    margin-bottom: 10px;
+}
+.brochure-modal .btn-secondary {
+    color: #9E9E9E;
+    background-color: #e2e2e2;
+    border-color: #d2d2d2;
+}
+.brochure-modal-form .custom-control-label {
+    margin-bottom: 0px;
+    font-family: 'OpenSans SemiBold';
+    margin-top: 4px;
+}
+.brochure-modal-form .form-control {
+    padding: 5px;
+    font-size: 14px;
+    line-height: 1;
+    color: #495057;
+    background-color: #fbfbfb;
+    border: 1px solid #d4d4d4;
+    border-radius: 0;
+}
+.brochure-modal-form .col-form-label {
+     font-family: 'OpenSans SemiBold';
+     color: #000000;
+}
+.brochure-modal .modal-title {
+    margin-bottom: 0;
+    line-height: 1.5;
+    font-family: 'OpenSans Regular';
+    font-size: 16px;
+    color: #ffffff;
+}
+@media screen and (max-width: 1440px) {
+    section.top-picture {
+        background-position-x: -181px;
+        height:340px;
+    }
+    .QFS-content h3, .QCI-content h3 {
+        font-size: 20px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    .solution-citation {
+        padding-top: 85px;
+    }
+    section.top-picture {
+        height: 290px;
+        background-position-x: center;
+    }
+    .solution-citation h4 {
+        font-size: 25px;
+    }
+    .solutions-nav.col-md-3,
+    .QFS-content.col-md-9,
+    .QCI-content.col-md-9{
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .solutions-nav embed{
+        display: none;
+    }
+}
+@media screen and (max-width: 1200px) {
+    button.blue-btn {
+        font-size: 14px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .demo-section .bg-demo {
+        width: 100%;
+    }
+    .solutions-nav li {
+        margin: 5px 8px;
+    }
+    .col-md-1.solutions-nav {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    section.QFS-section .col-md-11,
+    section.QCI-section .col-md-11{
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .demo-section .bg-demo {
+        height: 322px;
+        padding: 10% 6%;
+    }
+}
+@media screen and (max-width: 414px) {
+    .solutions-nav li {
+        width: 100%;
+        height: 50px;
+    }
+    .nav-btn img {
+        width: 24px;
+    }
+    .solution-citation {
+        padding-top: 40px;
+    }
+    section.top-picture {
+        height: 235px;
+        background-position: center top;
+    }
+    .solution-citation h4 {
+        font-size: 20px;
+    }
+    .title-section {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .bg-demo h5 {
+        font-size: 20px;
+    }
+    .QFS-content, .QCI-content {
+        padding: 20px;
+    }
+    section.demo-section {
+        margin: 0 0 15px !important;
+    }
+}
+@media screen and (max-width: 375px) {
+    .yellow-btn {
+        padding: 17px;
+        font-size: 18px;
+    }
+    .solutions-nav li {
+        margin: 5px;
+    }
+    .solutions-nav ul {
+        margin-right: 0;
+    }
+    .text-center.mt-5.mb-5 {
+        margin: 20px 0 0 !important;
+    }
+}

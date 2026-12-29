@@ -1,0 +1,105 @@
+section.top-picture{
+    background-image: url("../img/bg-pourquoi-ads.jpg");
+    height:466px;
+}
+.pourquoi-ads-content {
+    padding: 23px 15px;
+}
+.pourquoi-ads-content h4 {
+    font-size: 26px;
+    font-family: 'OpenSans Semibold';
+}
+.pourquoi-ads-content p {
+    font-size: 20px;
+}
+.pourquoi-ads-content ul {
+    font-size: 20px;
+    list-style: none;
+}
+.pourquoi-ads-content ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 32px;
+    color: #08677f;
+}
+#video-background {
+    /*  making the video fullscreen  */
+    position: absolute;
+    right: 0;
+    min-width: 100%;
+    width:100%;
+    z-index: 1;
+    background-color: #000;
+    box-shadow: 1px 1px 4px 1px #607D8B;
+    border: 6px solid #000000;
+    border-radius: 3px;
+}
+.video video {
+    margin: 15px;
+}
+.pourquoi-ads-section .row {
+    padding: 70px;
+}
+.title-section{
+    padding: 70px 290px;
+}
+@media screen and (max-width: 1440px) {
+    .pourquoi-ads-content ul,
+    .pourquoi-ads-content p {
+        font-size: 16px;
+    }
+    .pourquoi-ads-content h4 {
+        font-size: 20px;
+    }
+    section.top-picture{
+        height:340px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    section.top-picture {
+        height: 290px;
+        background-position-x: -275px;
+        background-position-y: -98px;
+    }
+    .pourquoi-ads-content {
+        height: 310px;
+    }
+    .pourquoi-ads-content h4 {
+        font-size: 20px;
+    }
+    .pourquoi-ads-content p {
+        font-size: 16px;
+    }
+    .pourquoi-ads-content ul {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .pourquoi-ads-content {
+        height: auto;
+    }
+    section.pourquoi-ads-section .col-md-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    section.pourquoi-ads-section .col-md-6:last-child{
+        border-top:1px solid #dee2e6;
+    }
+    section.top-picture {
+        background-position-x: -543px;
+    }
+}
+@media screen and (max-width: 414px) {
+    section.top-picture {
+        background-position-x: center;
+        background-size: cover;
+        background-position-y: center;
+    }
+    .pourquoi-ads-section .row {
+        padding: 10px;
+    }
+    #video-background {
+        position: relative;
+        right: auto;
+    }
+}

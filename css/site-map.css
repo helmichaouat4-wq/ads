@@ -1,0 +1,39 @@
+.site-map-content h3 {
+    color: #212121;
+    font-family: 'OpenSans SemiBold';
+    font-size: 18px;
+    text-transform: uppercase;
+}
+.site-map-content ul{
+    list-style: none;
+    padding-left: 10px;
+    font-size: 15px;
+    line-height: 2;
+    position: relative;
+}
+section.site-map-content {
+    padding: 70px 80px 100px;
+}
+.site-map-content ul li:before {
+    content: '';
+    width: 5px;
+    border-radius: 50px;
+    height: 5px;
+    background: #c1c2c2;
+    position: absolute;
+    top: 13px;
+    left: -13px;
+}
+.site-map-content ul li {
+    position: relative;
+}
+footer.contact-footer{
+    position: absolute;
+    bottom: 0;
+    width:100%;
+}
+@media screen and (max-width: 768px) {
+    section.site-map-content {
+        padding: 20px;
+    }
+}

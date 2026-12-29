@@ -1,0 +1,216 @@
+section.top-picture{
+    background-image: url("../img/bg-nous-connaitre.jpg");
+    height:466px;
+}
+.demo-block{
+    background-image: url("../img/demo-pic.jpeg");
+    background-size: cover;
+    height:300px;
+    margin: 15px 0;
+    color: #ffffff;
+    font-size: 20px;
+    position: relative;
+}
+/*.demo-block #video-background {
+     !*  making the video fullscreen  *!
+     position: absolute;
+     right: 0;
+     min-width: 100%;
+     height: 300px;
+     z-index: -100;
+     background-color: #000;
+ }*/
+.demo-block ul{
+    background: #00000094;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px 50px;
+    margin-bottom: 0;
+}
+.demo-block button.blue-btn{
+    padding: 6px 10px;
+    position: absolute;
+    right: 0;
+    bottom: 33px;
+}
+.presentation-block {
+    padding-top: 55px;
+    padding-bottom: 12px;
+    font-size: 20px;
+}
+.citation-block {
+    padding: 58px 0;
+}
+footer.blockquote-footer{
+    margin-top: 0;
+}
+.citation-block .blockquote p{
+    font-size: 26px;
+}
+.citation-block .blockquote i.fas {
+    font-size: 30px;
+    color: #606060;
+}
+
+.join-team-block{
+    position: relative;
+    background-image: url("../img/bg-team.jpg");
+    height:380px;
+    margin: 15px 0;
+    text-transform: uppercase;
+    padding: 30px;
+}
+.join-team-block h4, .join-team-block h5 {
+    font-family: 'OpenSans Bold';
+    font-size: 20px;
+}
+.join-team-block h5 {
+    color: #ffffff;
+    margin-top: 50px;
+}
+.join-team-block button.yellow-btn {
+    position: absolute;
+    border-bottom-right-radius:0;
+    border-top-right-radius: 0;
+    bottom: 30px;
+    right: 0;
+}
+.team-block{
+    padding-top: 70px;
+    text-align: ;
+}
+.team-block p{
+    font-size: 20px;
+}
+.team-block h5{
+    margin-top:12px;
+}
+.team-block ul {
+    font-size: 20px;
+    list-style: none;
+}
+.team-block ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 32px;
+    color: #0099dd;
+}
+.team-icon-block h4 {
+    margin: 15px auto;
+}
+.icon-block {
+    padding: 20px;
+    text-align: center;
+}
+.icon-block p {
+    font-family: 'OpenSans Bold';
+    font-size: 18px;
+    margin-top: 20px;
+}
+@media screen and (max-width: 1440px) {
+    .presentation-block {
+        font-size: 16px;
+    }
+    .demo-block {
+        font-size: 15px;
+    }
+    .team-block h5 {
+        font-size: 16px;
+    }
+    .team-block p {
+        font-size: 16px;
+    }
+    .team-block ul {
+        font-size: 16px;
+    }
+    .join-team-block {
+        height: 300px;
+        background-position-y: -66px;
+        background-repeat: no-repeat;
+    }
+    .icon-block p {
+        font-size: 15px;
+    }
+    section.top-picture{
+        height:340px;
+    }
+    .citation-block .blockquote p{
+        font-size: 23px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    section.top-picture {
+        background-image: url(../img/bg-nous-connaitre.jpg);
+        height: 290px;
+        background-position-y: -64px;
+        background-position-x: -713px;
+    }
+    .presentation-block h5 {
+        font-size: 17px;
+    }
+    .presentation-block p {
+        font-size: 17px;
+    }
+    .demo-block {
+        height: 121px;
+        font-size: 18px;
+        padding: 15px 10px;
+    }
+    .citation-block {
+        padding: 20px 0;
+    }
+    .team-block {
+        padding-top: 30px;
+    }
+    .icon-block img {
+        width: 70px;
+    }
+    .icon-block span {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .col-md-7.presentation-block,
+    .col-md-5.demo-block-section,
+    .col-md-7.team-block,
+    .col-md-5.join-team-section{
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .icon-block span {
+        font-size: 17px;
+        margin-left: 0;
+        display: block;
+        text-align: center;
+        margin-top: 15px;
+    }
+    .demo-block {
+        height: 228px;
+        padding: 32px 10px;
+    }
+    .icon-block {
+        text-align: center;
+    }
+    .join-team-block {
+        height: 361px;
+        background-position-x: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .citation-block .blockquote p {
+        font-size: 24px;
+    }
+    .team-block p {
+        font-size: 18px;
+    }
+    .team-block ul {
+        font-size: 18px;
+    }
+}
+@media screen and (max-width: 414px) {
+    .icon-block span {
+        font-size: 14px;
+    }
+}
